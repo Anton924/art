@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """1-line art data."""
 art_dic = {
+    "wroclaw dwarf": "/\\(o{=}o)",
     "fish1": "><(((('>",
     "fish2": "><>",
     "fish3": "`·.¸¸ ><((((º>.·´¯`·><((((º>    ",
